@@ -1,0 +1,12 @@
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\bin\Debug\net9.0\RentCarServer.Application.deps.json
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\bin\Debug\net9.0\RentCarServer.Application.dll
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\bin\Debug\net9.0\RentCarServer.Application.pdb
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.csproj.AssemblyReference.cache
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.AssemblyInfoInputs.cache
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.AssemblyInfo.cs
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.csproj.CoreCompileInputs.cache
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.dll
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\refint\RentCarServer.Application.dll
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\RentCarServer.Application.pdb
+C:\Users\TSRC\Documents\GitHub\RentCar\RentCarServer\src\RentCarServer.Application\obj\Debug\net9.0\ref\RentCarServer.Application.dll
